@@ -1,5 +1,5 @@
 +++
-title = "通过 AirPlay 在你的 Arch Linux 播放音乐"
+title = "让 Arch Linux 接收 AirPlay"
 description = "介绍如何在 Arch Linux 上通过 Shairport Sync 接收 AirPlay 音频播放。"
 date = 2021-11-14T23:09:00+08:00
 lastmod = 2024-12-29T09:42:05+08:00

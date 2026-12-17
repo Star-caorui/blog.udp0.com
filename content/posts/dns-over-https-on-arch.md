@@ -1,5 +1,5 @@
 +++
-title = "在 Arch Linux 使用 DoH 来加密你的 DNS"
+title = "在 Arch Linux 上用 DoH"
 description = "介绍如何在 Arch Linux 上部署 DNS over HTTPS，以缓解 DNS 劫持与污染问题。"
 date = 2021-12-13T06:38:00+08:00
 lastmod = 2024-12-29T09:44:35+08:00

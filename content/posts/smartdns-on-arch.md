@@ -1,5 +1,5 @@
 +++
-title = "在 Arch Linux 使用 SmartDNS 来加速 DNS 解析"
+title = "用 SmartDNS 加速 Arch 的 DNS"
 description = "介绍如何在 Arch Linux 上使用 SmartDNS 结合 ChinaList 优化 DNS 解析体验。"
 date = 2022-09-04T09:04:00+08:00
 lastmod = 2025-06-16T13:59:50+08:00
@@ -7,7 +7,7 @@ slug = "smartdns-on-arch"
 +++
 
 ## 前言
-我之前写过一篇 [在 Arch Linux 使用 DoH 来加密你的 DNS][1] 来解决 DNS 污染的问题，但这个方案还是有些问题。
+我之前写过一篇 [在 Arch Linux 上用 DoH][1] 来解决 DNS 污染的问题，但这个方案还是有些问题。
 
 > [!NOTE] 背景说明
 > 使用 DoH 后，DNS 解析速度可能会下降，这是正常现象。因为无论什么 DNS，一般都很难比 ISP 自带 DNS 更快，只是运营商返回的结果可能存在劫持或污染。

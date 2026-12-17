@@ -1,5 +1,5 @@
 +++
-title = "使用 Windows 11 的 WSL2 运行 ChatGLM 大模型"
+title = "在 WSL2 里跑 ChatGLM-6B"
 description = "记录在 Windows 11 的 WSL2 环境中运行 ChatGLM 大模型的准备与安装步骤。"
 date = 2026-10-08T04:06:18+08:00
 lastmod = 2026-10-08T04:06:18+08:00
