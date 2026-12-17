@@ -11,11 +11,12 @@
       {{ end }}
     </ul>
   {{ else }}
-    <h1>{{ .Title }}</h1>
-
-    {{ if eq .Section "posts" }}
-      <time>{{ .Date.Format "2006-01-02" }}</time>
-    {{ end }}
+    <header>
+      <h1>{{ .Title }}</h1>
+      {{ if eq .Section "posts" }}
+        <time>{{ .Date.Format "2006-01-02" }}</time>
+      {{ end }}
+    </header>
 
     <div class="typo">
       {{ .Content }}

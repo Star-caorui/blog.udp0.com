@@ -28,16 +28,15 @@
         {{ range . }}
           <a{{ if eq .URL $current }} class="is-active"{{ end }} href="{{ .URL }}">{{ .Name }}</a>
         {{ end }}
+        {{ with $rss }}
+          <a href="{{ .RelPermalink }}" target="_blank">RSS</a>
+        {{ end }}
       </nav>
     {{ end }}
     <main>
       {{ block "main" . }}{{ end }}
     </main>
     <footer>
-      {{ with $rss }}
-        <a href="{{ .RelPermalink }}" target="_blank">RSS</a><br>
-      {{ end }}
-      © 2020–{{ now.Year }} Betterr<br>
       <a href="https://beian.miit.gov.cn/" target="_blank" rel="nofollow">蒙 ICP 备 2022000209 号 - 2</a>
     </footer>
   </body>
