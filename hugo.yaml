@@ -21,6 +21,8 @@ markup:
   goldmark:
     parser:
       autoHeadingID: false
+    renderer:
+      unsafe: true
   highlight:
     codeFences: false
 
@@ -41,3 +43,6 @@ menus:
     - name: 关于我
       pageRef: /about
       weight: 40
+    - name: 模型
+      pageRef: /models
+      weight: 50
